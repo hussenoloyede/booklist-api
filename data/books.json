@@ -1,0 +1,30 @@
+{
+  "books": [
+    {
+      "id": "book-1",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "reviews": [
+        {
+          "reviewId": "seed-1",
+          "name": "Alice",
+          "rating": 5,
+          "comment": "A must-read.",
+          "createdAt": "2024-01-01T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "book-2",
+      "title": "The Pragmatic Programmer",
+      "author": "Andrew Hunt & David Thomas",
+      "reviews": []
+    },
+    {
+      "id": "book-3",
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "reviews": []
+    }
+  ]
+}
